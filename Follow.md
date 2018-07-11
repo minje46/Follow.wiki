@@ -22,6 +22,7 @@
 - If user set some schedule or make some events, searching the way from departure to destination will be worked automatically. 
 <br>And then, user can check the result how to get destination.
 <br></br>
+<br></br>
 
 ## What is Follow? 
 <u></u>
