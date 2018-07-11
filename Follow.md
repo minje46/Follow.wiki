@@ -19,7 +19,8 @@
 - It is possible to set an alarm manually.
 - If user set some schedule or make some events, the alarm will be set automatically. 
 4. Searching the route.
-- 
+- If user set some schedule or make some events, searching the way from departure to destination will be worked automatically. 
+<br>And then, user can check the result how to get destination.
 <br></br>
 
 ## What is Follow? 
