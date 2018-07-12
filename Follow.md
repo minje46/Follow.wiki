@@ -24,6 +24,10 @@
 <br></br>
 <br></br>
 
-## What is Follow? 
+## How was the Follow developed?
+- Basically schedule and calendar and alarm was developed based on open sources.
+- For implementing map and searching the way, Google Map API, Google places API and Odysay API were used.
+- All data of schedule and events are stored in SQL database which is provided in Android Studio itself.
+- The key function of Follow is searching the way is worked automatically.<br> For this, it is implemented by thread in background.
 <u></u>
 
