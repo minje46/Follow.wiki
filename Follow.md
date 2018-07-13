@@ -124,6 +124,8 @@ int main(void)
 - The notion of namespace is that it names specific space
 - Normally we use "std::cin"" is also kind of namespace. 
 <br>(std라는 이름공간 안에 존재하는 cin을 참조하겠다는 의미로 사용되는 것.)</br>
+- ```::val``` can access gloabal variable.
+<br>(```::```을 사용함으로써, C++ 에서는 전역변수를 call 한다는 의미를 가진다.)</br>
 <br></br><br></br><br></br>
 2. using
 - using defines namespace and makes utility of namespace higher.
