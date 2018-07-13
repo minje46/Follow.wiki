@@ -143,4 +143,5 @@ int main(void)
 {
    function();
 }
-
+```
+- With ```using namespace std;```, It is possible to use just ```cout<<"Hello world""<<endl```  
