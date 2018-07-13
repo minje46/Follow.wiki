@@ -121,3 +121,4 @@ int main(void)
    function();
 }
 ```
+- The notion of namespace is that it names specific space
