@@ -118,9 +118,29 @@ namespace B
 
 int main(void)
 {
-   function();
+   A::function();
 }
 ```
 - The notion of namespace is that it names specific space
 - Normally we use "std::cin"" is also kind of namespace. 
-<br>(std라는 이름공간 안에 존재하는 cin을 참조하겠다는 의미로 사용되는 것.)
+<br>(std라는 이름공간 안에 존재하는 cin을 참조하겠다는 의미로 사용되는 것.)</br>
+<br></br><br></br><br></br>
+2. using
+- using defines namespace and makes utility of namespace higher.
+<br>(using은 이름공간에서 선언된 공간을 using 한다는 의미로, namespace 내부의 것을 이용할 때, 매번 namespace:: 로 참조해야 했던 문제점을 해결시켜준다.)</br> 
+```
+#include <iostream>
+
+namespace A
+{
+   void function(void)
+   {
+      std::cout<<"A의 method"<<std::endl;
+   }
+}
+using namespace A;
+int main(void)
+{
+   function();
+}
+
