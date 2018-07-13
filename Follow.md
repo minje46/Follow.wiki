@@ -122,3 +122,5 @@ int main(void)
 }
 ```
 - The notion of namespace is that it names specific space
+- Normally we use "std::cin"" is also kind of namespace. 
+<br>(std라는 이름공간 안에 존재하는 cin을 참조하겠다는 의미로 사용되는 것.)
